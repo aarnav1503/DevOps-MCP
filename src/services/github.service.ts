@@ -398,7 +398,7 @@ function createOctokitAdapter(options: {
     request: {
       timeout: options.timeoutMs,
     },
-    userAgent: 'devops-mcp/0.1.0',
+    userAgent: 'devops-mcp/1.0.0',
   });
 
   return {

@@ -397,7 +397,7 @@ export default function SettingsPage() {
           </div>
           <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2.5">
             <dt className="text-muted-foreground">Frontend version</dt>
-            <dd className="tabular font-mono text-foreground">0.1.0</dd>
+            <dd className="tabular font-mono text-foreground">1.0.0</dd>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2.5">
             <dt className="text-muted-foreground">Frontend environment</dt>

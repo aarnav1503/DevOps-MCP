@@ -1,6 +1,6 @@
 {
   "name": "devops-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "AI-connected DevOps MCP backend server and shared service layer",
   "private": true,
   "type": "module",

@@ -1,5 +1,8 @@
 # DevOps MCP
 
+[![CI](https://github.com/aarnav1503/DevOps-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/aarnav1503/DevOps-MCP/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Read-only infrastructure observability platform pairing an official MCP TypeScript SDK v2 server with a Fastify REST API and a React monitoring dashboard.**
 
 DevOps MCP exposes host system metrics, Docker containers, centralized logs, SSRF-protected HTTP/HTTPS service health checks, GitHub Actions CI/CD activity, and security audit trails through a single shared service layer—accessible both by MCP-compatible AI clients and a web dashboard.
@@ -256,7 +259,7 @@ All `/api/v1/*` resource routes are strictly read-only (`GET`) and return `{ ok:
 - **Process-local rate limiting:** Per-IP rate limits are not shared across horizontally scaled instances.
 - **Unexposed security metadata on REST API:** Bearer auth status, JSONL persistence state, individual allow/deny tool lists, and principal identity are not returned by `/api/v1/audit/policy`.
 - **No frontend automated test suite:** Backend has 19 Vitest suites (`143` tests); `devops-mcp-frontend/` currently relies on TypeScript checking and Vite production builds.
-- **Screenshots pending:** Image slots in `docs/screenshots/` await real captures from the user's browser.
+- **Optional integrations require local configuration:** Docker, GitHub Actions, service health checks, and host log search require their respective daemon or environment configuration (`GITHUB_TOKEN`, `HEALTH_SERVICES_JSON`, `LOG_ALLOWED_DIRS`/`LOG_ALLOWED_FILES`).
 
 ---
 
@@ -275,7 +278,9 @@ All `/api/v1/*` resource routes are strictly read-only (`GET`) and return `{ ok:
 - [docs/architecture.md](docs/architecture.md) — Mermaid system diagram and design principles
 - [docs/setup.md](docs/setup.md) — Step-by-step setup and troubleshooting
 - [docs/mcp-integration.md](docs/mcp-integration.md) — Complete MCP tools, resources, prompts, and client setup
-- [docs/screenshots/README.md](docs/screenshots/README.md) — Recommended screenshot capture checklist
+- [docs/screenshots/README.md](docs/screenshots/README.md) — Captured screenshot inventory and optional additional captures
+- [CHANGELOG.md](CHANGELOG.md) — Release history (`v1.0.0`)
+- [docs/releases/v1.0.0.md](docs/releases/v1.0.0.md) — `v1.0.0` release notes
 
 ---
 

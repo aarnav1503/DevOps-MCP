@@ -24,7 +24,7 @@ import { registerSystemTools } from './tools/system.tools.js';
 
 export const SERVER_METADATA = {
   name: 'devops-mcp',
-  version: '0.1.0',
+  version: '1.0.0',
 } as const;
 
 export const SERVER_CAPABILITIES: ServerCapabilities = {

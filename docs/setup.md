@@ -134,7 +134,7 @@ Expected response:
 {
   "status": "ok",
   "service": "devops-mcp",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "mode": "api",
   "timestamp": "..."
 }

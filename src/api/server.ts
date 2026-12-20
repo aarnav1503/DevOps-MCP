@@ -223,7 +223,7 @@ export async function createApiApp(
   app.get('/health', async () => ({
     status: 'ok',
     service: 'devops-mcp',
-    version: '0.1.0',
+    version: '1.0.0',
     mode: 'api',
     timestamp: new Date().toISOString(),
   }));
