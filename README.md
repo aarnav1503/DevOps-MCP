@@ -83,23 +83,36 @@ See the full component diagram and design principles in [docs/architecture.md](d
 
 ## Screenshots
 
-Real application screenshots can be added under `docs/screenshots/` following [docs/screenshots/README.md](docs/screenshots/README.md).
+Captured directly from the locally running application (`1440×1000` desktop viewport). Integrations requiring external credentials or daemons reflect their honest local states (Docker unavailable, GitHub token unset, AI orchestration not configured). See [docs/screenshots/README.md](docs/screenshots/README.md) for details and optional additional captures.
 
-| Overview | System Monitoring |
+### Infrastructure & System Monitoring
+
+| Overview Dashboard | System Monitoring |
 | --- | --- |
-| `docs/screenshots/overview.png` *(pending capture)* | `docs/screenshots/system.png` *(pending capture)* |
+| ![Overview Dashboard](docs/screenshots/overview.png) | ![System Monitoring](docs/screenshots/system-monitoring.png) |
+
+### Containers & Logs
 
 | Docker Explorer | Logs Explorer |
 | --- | --- |
-| `docs/screenshots/docker.png` *(pending capture)* | `docs/screenshots/logs.png` *(pending capture)* |
+| ![Docker Explorer](docs/screenshots/docker.png) | ![Logs Explorer](docs/screenshots/logs-explorer.png) |
+
+### Service Health & CI/CD
 
 | Service Health | GitHub & CI/CD |
 | --- | --- |
-| `docs/screenshots/health.png` *(pending capture)* | `docs/screenshots/github.png` *(pending capture)* |
+| ![Service Health](docs/screenshots/service-health.png) | ![GitHub & CI/CD](docs/screenshots/github-cicd.png) |
 
-| Security & Audit | AI Assistant & Settings |
+### Security, AI Assistant & Settings
+
+| Security & Audit | AI Assistant |
 | --- | --- |
-| `docs/screenshots/audit.png` *(pending capture)* | `docs/screenshots/assistant.png` · `docs/screenshots/settings.png` *(pending capture)* |
+| ![Security & Audit](docs/screenshots/security-audit.png) | ![AI Assistant](docs/screenshots/ai-assistant.png) |
+
+<p align="center">
+  <strong>Settings</strong><br />
+  <img src="docs/screenshots/settings.png" alt="Settings" width="600" />
+</p>
 
 ---
 
@@ -263,3 +276,9 @@ All `/api/v1/*` resource routes are strictly read-only (`GET`) and return `{ ok:
 - [docs/setup.md](docs/setup.md) — Step-by-step setup and troubleshooting
 - [docs/mcp-integration.md](docs/mcp-integration.md) — Complete MCP tools, resources, prompts, and client setup
 - [docs/screenshots/README.md](docs/screenshots/README.md) — Recommended screenshot capture checklist
+
+---
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
